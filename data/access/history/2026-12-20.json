@@ -1,6 +1,6 @@
 {
   "schema": "apachenc-access-v1",
-  "generatedAt": "2026-12-20T03:08:16.473Z",
+  "generatedAt": "2026-12-20T03:50:42.658Z",
   "timezone": "UTC",
   "note": "Aggregated request telemetry only. No IP addresses or user agents are published. Claude user-agent matches are unverified unless the source IP is in Anthropic’s official crawler ranges. Not proof of training use.",
   "classifications": [
@@ -14,33 +14,33 @@
     {
       "repo": "try-works/apachenc",
       "firstSeen": "2026-12-20T03:06:20.202Z",
-      "lastSeen": "2026-12-20T03:07:52.277Z",
+      "lastSeen": "2026-12-20T03:49:53.210Z",
       "totals": {
-        "total": 4,
+        "total": 135,
         "anthropic-verified": 0,
-        "claude-ua-unverified": 1,
+        "claude-ua-unverified": 2,
         "github-camo": 1,
-        "other-automated": 1,
-        "browser-or-other": 1,
+        "other-automated": 40,
+        "browser-or-other": 92,
         "endpoints": {
-          "page": 2,
-          "verify": 1,
-          "pixel": 1
+          "page": 112,
+          "verify": 7,
+          "pixel": 16
         }
       },
       "days": [
         {
           "date": "2026-12-20",
-          "total": 4,
+          "total": 135,
           "anthropic-verified": 0,
-          "claude-ua-unverified": 1,
+          "claude-ua-unverified": 2,
           "github-camo": 1,
-          "other-automated": 1,
-          "browser-or-other": 1,
+          "other-automated": 40,
+          "browser-or-other": 92,
           "endpoints": {
-            "page": 2,
-            "verify": 1,
-            "pixel": 1
+            "page": 112,
+            "verify": 7,
+            "pixel": 16
           }
         }
       ]
