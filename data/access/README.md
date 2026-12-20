@@ -6,7 +6,7 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 
 ## Snapshot
 
-- **Snapshot timestamp (UTC):** 2026-12-20 03:50:42 UTC (`2026-12-20T03:50:42.658Z`)
+- **Snapshot timestamp (UTC):** 2026-12-20 04:12:44 UTC (`2026-12-20T04:12:44.681Z`)
 - **Snapshot date (UTC):** 2026-12-20
 - **Snapshot files:** [latest.json](latest.json) · [history/2026-12-20.json](history/2026-12-20.json)
 - **Public page:** [https://no-claude.com/access](https://no-claude.com/access)
@@ -16,13 +16,13 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 
 | Repo | Total | Anthropic IP verified | Claude UA unverified | GitHub Camo | Other automated | Browser or other | Last seen UTC |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| try-works/apachenc | 135 | 0 | 2 | 1 | 40 | 92 | 2026-12-20 03:49 UTC |
+| try-works/apachenc | 237 | 1 | 6 | 2 | 58 | 170 | 2026-12-20 04:12 UTC |
 
 ## Daily breakdown
 
 | Repo | Date UTC | Total | Anthropic IP verified | Claude UA unverified | GitHub Camo | Other automated | Browser or other |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| try-works/apachenc | 2026-12-20 | 135 | 0 | 2 | 1 | 40 | 92 |
+| try-works/apachenc | 2026-12-20 | 237 | 1 | 6 | 2 | 58 | 170 |
 
 ---
 
