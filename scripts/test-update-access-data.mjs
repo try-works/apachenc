@@ -132,9 +132,10 @@ function sequence(...handlers) {
 }
 
 async function startFixture(handler) {
-  const state = { requests: 0 };
+  const state = { requests: 0, headers: [] };
   const server = http.createServer((req, res) => {
     state.requests += 1;
+    state.headers.push(req.headers);
     req.resume();
     try {
       handler(req, res, state.requests);
@@ -253,6 +254,8 @@ const ACCESS_DIR = path.join('data', 'access');
 const LATEST_REL = path.join(ACCESS_DIR, 'latest.json');
 const README_REL = path.join(ACCESS_DIR, 'README.md');
 const HISTORY_REL = path.join(ACCESS_DIR, 'history');
+// Retired hosted domain fragment; asserted absent so stale-origin links cannot regress.
+const RETIRED_HOST = 'try.works';
 
 // ---------------------------------------------------------------------------
 // Test registry and mini harness
@@ -277,6 +280,12 @@ test('valid payload writes latest.json, history and README', async () => {
     assert.equal(result.timedOut, false, 'CLI timed out');
     assert.equal(result.code, 0, 'expected exit 0; stderr=' + result.stderr + ' stdout=' + result.stdout);
     assert.equal(fixture.state.requests, 1, 'success should fetch exactly once');
+    assert.equal(fixture.state.headers.length, 1, 'success should record headers for exactly one request');
+    assert.equal(
+      fixture.state.headers[0]['user-agent'],
+      'apachenc-access-snapshot/1.0 (+https://no-claude.com)',
+      'request User-Agent must identify the snapshot client and the no-claude.com origin',
+    );
 
     const accessDir = path.join(root, ACCESS_DIR);
     const rawLatest = await readFile(path.join(root, LATEST_REL), 'utf8');
@@ -293,9 +302,9 @@ test('valid payload writes latest.json, history and README', async () => {
     assert.ok(readme.startsWith('# Access data\n'), 'README must start with the H1 title');
     const expectedSubstrings = [
       'aggregated request telemetry',
-      'https://apachenc.try.works',
-      'https://apachenc.try.works/access',
-      'https://apachenc.try.works/api/access/daily.json',
+      'https://no-claude.com',
+      'https://no-claude.com/access',
+      'https://no-claude.com/api/access/daily.json',
       'No IP addresses or user agents are published',
       'Verified Anthropic source-IP counts are reported separately from unverified Claude user-agent counts',
       'not proof of training use or of reading/copying the license',
@@ -320,6 +329,7 @@ test('valid payload writes latest.json, history and README', async () => {
     for (const expected of expectedSubstrings) {
       assert.ok(readme.includes(expected), 'README missing expected text: ' + expected + '\n--- README ---\n' + readme);
     }
+    assert.ok(!readme.includes(RETIRED_HOST), 'README must not mention the retired domain ' + RETIRED_HOST);
     assert.ok(readme.endsWith('\n'), 'README must end with a newline');
     assert.ok(!readme.endsWith('\n\n'), 'README must end with a single newline');
 
@@ -343,6 +353,29 @@ test('valid payload writes latest.json, history and README', async () => {
     assert.deepEqual((await readdir(accessDir)).sort(), ['README.md', 'history', 'latest.json']);
     assert.deepEqual(await readdir(path.join(accessDir, 'history')), ['2026-12-20.json']);
   });
+});
+
+test('defaults and --help target no-claude.com, not the retired origin', async () => {
+  const source = await readFile(CLI_PATH, 'utf8');
+  const expectedDefaults = [
+    "const DEFAULT_URL = 'https://no-claude.com/api/access/daily.json';",
+    "const PUBLIC_PAGE_URL = 'https://no-claude.com/access';",
+    "const API_URL = 'https://no-claude.com/api/access/daily.json';",
+    "const SITE_URL = 'https://no-claude.com';",
+  ];
+  for (const expected of expectedDefaults) {
+    assert.ok(source.includes(expected), 'update-access-data.mjs missing expected default: ' + expected);
+  }
+  assert.ok(!source.includes(RETIRED_HOST), 'update-access-data.mjs must not reference the retired domain ' + RETIRED_HOST);
+
+  const result = await runCli({ args: ['--help'] });
+  assert.equal(result.timedOut, false, '--help timed out');
+  assert.equal(result.code, 0, '--help must exit 0; stderr=' + result.stderr);
+  assert.ok(
+    result.stdout.includes('default: https://no-claude.com/api/access/daily.json'),
+    '--help must advertise the new default URL; stdout=' + result.stdout,
+  );
+  assert.ok(!result.stdout.includes(RETIRED_HOST), '--help must not reference the retired domain; stdout=' + result.stdout);
 });
 
 test('re-running the same date is deterministic and overwrites that day\'s history', async () => {
@@ -658,8 +691,9 @@ test('empty repos array produces empty-state README without tables', async () =>
     assert.ok(readme.includes('**Snapshot date (UTC):** 2026-12-20'));
     assert.ok(readme.includes('[latest.json](latest.json)'));
     assert.ok(readme.includes('[history/2026-12-20.json](history/2026-12-20.json)'));
-    assert.ok(readme.includes('https://apachenc.try.works/access'));
-    assert.ok(readme.includes('https://apachenc.try.works/api/access/daily.json'));
+    assert.ok(readme.includes('https://no-claude.com/access'));
+    assert.ok(readme.includes('https://no-claude.com/api/access/daily.json'));
+    assert.ok(!readme.includes(RETIRED_HOST), 'empty-state README must not mention the retired domain ' + RETIRED_HOST);
     assert.ok(readme.includes('scripts/update-access-data.mjs'));
     assert.ok(!readme.includes('| Repo |'), 'empty state must not contain table headers');
     assert.ok(!readme.split('\n').some((line) => line.startsWith('|')), 'empty state must not contain table rows');

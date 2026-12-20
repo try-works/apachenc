@@ -31,7 +31,7 @@ jobs:
       - name: Snapshot aggregated access data
         shell: bash
         env:
-          ACCESS_DATA_URL: https://apachenc.try.works/api/access/daily.json
+          ACCESS_DATA_URL: https://no-claude.com/api/access/daily.json
         run: node scripts/update-access-data.mjs
 
       - name: Commit and push access data

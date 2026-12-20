@@ -17,7 +17,7 @@
  *
  * Options:
  *   --url=<url> | --url <url>
- *       Source URL. Default: https://apachenc.try.works/api/access/daily.json
+ *       Source URL. Default: https://no-claude.com/api/access/daily.json
  *   --root=<dir> | --root <dir>
  *       Repository root to write under. Default: the parent directory of this
  *       script (resolved from import.meta.url, not from the current cwd).
@@ -103,10 +103,10 @@ import process from 'node:process';
 import { fileURLToPath } from 'node:url';
 
 const SCHEMA_ID = 'apachenc-access-v1';
-const DEFAULT_URL = 'https://apachenc.try.works/api/access/daily.json';
-const PUBLIC_PAGE_URL = 'https://apachenc.try.works/access';
-const API_URL = 'https://apachenc.try.works/api/access/daily.json';
-const SITE_URL = 'https://apachenc.try.works';
+const DEFAULT_URL = 'https://no-claude.com/api/access/daily.json';
+const PUBLIC_PAGE_URL = 'https://no-claude.com/access';
+const API_URL = 'https://no-claude.com/api/access/daily.json';
+const SITE_URL = 'https://no-claude.com';
 const CLASSIFICATIONS = Object.freeze([
   'anthropic-verified',
   'claude-ua-unverified',
@@ -357,7 +357,7 @@ async function fetchWithRetry(url, retryBaseMs) {
         redirect: 'follow',
         headers: {
           accept: 'application/json',
-          'user-agent': 'apachenc-access-snapshot/1.0 (+https://apachenc.try.works)',
+          'user-agent': 'apachenc-access-snapshot/1.0 (+https://no-claude.com)',
         },
         signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
       });

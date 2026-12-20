@@ -1,6 +1,6 @@
 # Access data
 
-This directory holds a daily snapshot of aggregated request telemetry from [https://apachenc.try.works](https://apachenc.try.works). The same data is available on the public [access page](https://apachenc.try.works/access) and from the JSON API at [https://apachenc.try.works/api/access/daily.json](https://apachenc.try.works/api/access/daily.json).
+This directory holds a daily snapshot of aggregated request telemetry from [https://no-claude.com](https://no-claude.com). The same data is available on the public [access page](https://no-claude.com/access) and from the JSON API at [https://no-claude.com/api/access/daily.json](https://no-claude.com/api/access/daily.json).
 
 No IP addresses or user agents are published in this snapshot. Verified Anthropic source-IP counts are reported separately from unverified Claude user-agent counts: an "Anthropic IP verified" request comes from a source IP address confirmed to belong to Anthropic, while a "Claude UA unverified" request only presents a Claude user agent and has not been verified. These numbers are aggregate request telemetry only; they are not proof of training use or of reading/copying the license.
 
@@ -9,8 +9,8 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 - **Snapshot timestamp (UTC):** 2026-12-20 03:08:16 UTC (`2026-12-20T03:08:16.473Z`)
 - **Snapshot date (UTC):** 2026-12-20
 - **Snapshot files:** [latest.json](latest.json) · [history/2026-12-20.json](history/2026-12-20.json)
-- **Public page:** [https://apachenc.try.works/access](https://apachenc.try.works/access)
-- **JSON API:** [https://apachenc.try.works/api/access/daily.json](https://apachenc.try.works/api/access/daily.json)
+- **Public page:** [https://no-claude.com/access](https://no-claude.com/access)
+- **JSON API:** [https://no-claude.com/api/access/daily.json](https://no-claude.com/api/access/daily.json)
 
 ## Totals by repository
 
