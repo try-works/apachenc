@@ -147,6 +147,18 @@ To use the hosted verification endpoint for your own project, replace `repo=try-
 
 Aggregated counts for your repository appear at [`https://no-claude.com/access?repo=OWNER/REPO`](https://no-claude.com/access?repo=OWNER/REPO) and [`https://no-claude.com/api/access?repo=OWNER/REPO`](https://no-claude.com/api/access?repo=OWNER/REPO).
 
+### 6. Block Anthropic at the Edge (Optional)
+
+The hosted configurator at [`https://no-claude.com/block`](https://no-claude.com/block) generates copy-ready rules for a visitor's own website from Anthropic's ARIN-registered ASNs (4167, 60808, 399358, 400243, 401551), RIPE Stat announced prefixes, and Anthropic's published crawler addresses and API outbound IP addresses.
+
+- **Cloudflare WAF:** a list-backed rule using `ip.src.asnum` with a custom IP list named `anthropic_sources`, plus an inline-expression alternative for plans without custom IP lists.
+- **Cloudflare Worker:** a generated helper that checks `request.cf.asn` and source CIDRs.
+- **nftables:** a generated ruleset (`table inet block_anthropic`).
+
+Downloads: [`anthropic-ips.txt`](https://no-claude.com/blocklist/anthropic-ips.txt) (17 IPv4 + 2 IPv6 collapsed CIDRs at time of writing), [`anthropic.nft`](https://no-claude.com/blocklist/anthropic.nft), [`cloudflare-worker.js`](https://no-claude.com/blocklist/cloudflare-worker.js), and JSON [`/api/blocklist`](https://no-claude.com/api/blocklist) (schema `apachenc-blocklist-v2`; `asns`, `ipv4`, `ipv6`, `counts`, `sources`).
+
+These rules are best effort and sources change. Blocking applies only to the visitor's own site and does not affect `no-claude.com`; those routes do not log requests. `robots.txt` is not enforcement.
+
 ## Public access data
 
 Aggregated request counts for the hosted license pages are public.
