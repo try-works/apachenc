@@ -1,0 +1,55 @@
+name: Update blocklist
+
+on:
+  schedule:
+    # Daily at 00:47 UTC.
+    - cron: '47 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-blocklist
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Run blocklist tests
+        shell: bash
+        run: node block/test-update-blocklist.mjs
+
+      - name: Regenerate blocklist outputs
+        shell: bash
+        run: node block/update.mjs
+
+      - name: Verify blocklist matches upstream
+        shell: bash
+        run: node block/update.mjs --check
+
+      - name: Commit and push blocklist changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add block
+          if git diff --cached --quiet; then
+            echo "No blocklist changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: update blocklist $(date -u +%F)"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

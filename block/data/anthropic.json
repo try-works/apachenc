@@ -1,0 +1,68 @@
+{
+  "schema": "apachenc-blocklist-v2",
+  "generatedAt": "2026-12-21T00:44:38.690Z",
+  "asns": [
+    4167,
+    60808,
+    399358,
+    400243,
+    401551
+  ],
+  "arinOrg": "AP-2440",
+  "ipv4": [
+    "34.152.124.140/32",
+    "34.153.21.190/32",
+    "34.162.27.34/32",
+    "34.162.86.102/32",
+    "34.162.90.102/32",
+    "34.162.111.78/32",
+    "34.162.153.71/32",
+    "34.162.191.81/32",
+    "34.162.230.222/32",
+    "34.162.244.71/32",
+    "34.186.252.4/32",
+    "136.79.143.251/32",
+    "136.83.20.215/32",
+    "153.61.208.0/20",
+    "160.79.104.0/21",
+    "209.249.57.0/24",
+    "216.73.216.0/22"
+  ],
+  "ipv6": [
+    "2607:6bc0::/48",
+    "2607:6bc0:11::/48"
+  ],
+  "counts": {
+    "ipv4": 17,
+    "ipv6": 2
+  },
+  "sources": [
+    {
+      "name": "ARIN RDAP organization AP-2440 (registered ASNs)",
+      "url": "https://rdap.arin.net/registry/entity/AP-2440",
+      "fields": "autnums[].startAutnum (ASNs registered to AP-2440)"
+    },
+    {
+      "name": "Anthropic published crawler addresses",
+      "url": "https://claude.com/crawling/bots.json",
+      "fields": "IPv4/IPv6 crawler prefixes from prefixes[].ipv4Prefix and prefixes[].ipv6Prefix (bots.json)"
+    },
+    {
+      "name": "Anthropic API outbound IP addresses",
+      "url": "https://platform.claude.com/docs/en/api/ip-addresses.md",
+      "fields": "Fenced code block prefixes in the Outbound IP addresses section of the API IP addresses documentation"
+    },
+    {
+      "name": "RIPE Stat announced prefixes",
+      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS{asn}&min_peers_seeing=10",
+      "fields": "data.prefixes[].prefix for each registered ASN (min_peers_seeing=10)"
+    }
+  ],
+  "notes": [
+    "Ranges come from ARIN org AP-2440 registered ASNs (4167, 60808, 399358, 400243, 401551) and their RIPE Stat announced prefixes, plus Anthropic's published crawler addresses and API outbound IP addresses.",
+    "ARIN registered networks are not added directly; only routed prefixes and published crawler and service addresses are included.",
+    "Ranges are collapsed to canonical CIDRs: duplicates, contained, overlapping and adjacent prefixes are merged.",
+    "ASN alone misses cloud-hosted crawler and service IPs; use the list too.",
+    "Ranges may change as Anthropic's ASN registrations, announced routes, crawler infrastructure, and published service addresses change."
+  ]
+}
