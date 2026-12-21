@@ -6,9 +6,9 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 
 ## Snapshot
 
-- **Snapshot timestamp (UTC):** 2026-12-20 04:12:44 UTC (`2026-12-20T04:12:44.681Z`)
-- **Snapshot date (UTC):** 2026-12-20
-- **Snapshot files:** [latest.json](latest.json) · [history/2026-12-20.json](history/2026-12-20.json)
+- **Snapshot timestamp (UTC):** 2026-12-21 00:41:11 UTC (`2026-12-21T00:41:11.012Z`)
+- **Snapshot date (UTC):** 2026-12-21
+- **Snapshot files:** [latest.json](latest.json) · [history/2026-12-21.json](history/2026-12-21.json)
 - **Public page:** [https://no-claude.com/access](https://no-claude.com/access)
 - **JSON API:** [https://no-claude.com/api/access/daily.json](https://no-claude.com/api/access/daily.json)
 
@@ -16,13 +16,34 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 
 | Repo | Total | Anthropic IP verified | Claude UA unverified | GitHub Camo | Other automated | Browser or other | Last seen UTC |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| try-works/apachenc | 237 | 1 | 6 | 2 | 58 | 170 | 2026-12-20 04:12 UTC |
+| try-works/apachenc | 2661 | 12 | 7 | 2 | 539 | 2101 | 2026-12-21 00:38 UTC |
+| OWNER/REPO | 37 | 1 | 0 | 0 | 10 | 26 | 2026-12-20 19:47 UTC |
+| dev/null | 3 | 0 | 0 | 0 | 0 | 3 | 2026-12-20 19:50 UTC |
+| try-works/apachen | 3 | 0 | 0 | 0 | 0 | 3 | 2026-12-20 04:21 UTC |
+| me/me | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-20 19:55 UTC |
+| owner/name | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-20 04:21 UTC |
+| aaa/aada | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 04:21 UTC |
+| etc/null | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 18:19 UTC |
+| iQuarc/Geco | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 06:52 UTC |
+| walkingon/KyrieCloudHub | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 07:54 UTC |
+| walkingon/cocos-creator-ui-frame-simple | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 08:08 UTC |
 
 ## Daily breakdown
 
 | Repo | Date UTC | Total | Anthropic IP verified | Claude UA unverified | GitHub Camo | Other automated | Browser or other |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| try-works/apachenc | 2026-12-20 | 237 | 1 | 6 | 2 | 58 | 170 |
+| try-works/apachenc | 2026-12-20 | 2608 | 12 | 7 | 2 | 524 | 2063 |
+| try-works/apachenc | 2026-12-21 | 53 | 0 | 0 | 0 | 15 | 38 |
+| OWNER/REPO | 2026-12-20 | 37 | 1 | 0 | 0 | 10 | 26 |
+| dev/null | 2026-12-20 | 3 | 0 | 0 | 0 | 0 | 3 |
+| try-works/apachen | 2026-12-20 | 3 | 0 | 0 | 0 | 0 | 3 |
+| me/me | 2026-12-20 | 2 | 0 | 0 | 0 | 0 | 2 |
+| owner/name | 2026-12-20 | 2 | 0 | 0 | 0 | 0 | 2 |
+| aaa/aada | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
+| etc/null | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
+| iQuarc/Geco | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
+| walkingon/KyrieCloudHub | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
+| walkingon/cocos-creator-ui-frame-simple | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
 
 ---
 
