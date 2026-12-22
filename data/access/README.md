@@ -6,9 +6,9 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 
 ## Snapshot
 
-- **Snapshot timestamp (UTC):** 2026-12-21 00:41:11 UTC (`2026-12-21T00:41:11.012Z`)
-- **Snapshot date (UTC):** 2026-12-21
-- **Snapshot files:** [latest.json](latest.json) · [history/2026-12-21.json](history/2026-12-21.json)
+- **Snapshot timestamp (UTC):** 2026-12-22 00:35:01 UTC (`2026-12-22T00:35:01.612Z`)
+- **Snapshot date (UTC):** 2026-12-22
+- **Snapshot files:** [latest.json](latest.json) · [history/2026-12-22.json](history/2026-12-22.json)
 - **Public page:** [https://no-claude.com/access](https://no-claude.com/access)
 - **JSON API:** [https://no-claude.com/api/access/daily.json](https://no-claude.com/api/access/daily.json)
 
@@ -16,34 +16,57 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 
 | Repo | Total | Anthropic IP verified | Claude UA unverified | GitHub Camo | Other automated | Browser or other | Last seen UTC |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| try-works/apachenc | 2661 | 12 | 7 | 2 | 539 | 2101 | 2026-12-21 00:38 UTC |
-| OWNER/REPO | 37 | 1 | 0 | 0 | 10 | 26 | 2026-12-20 19:47 UTC |
+| try-works/apachenc | 3901 | 15 | 8 | 2 | 703 | 3173 | 2026-12-22 00:32 UTC |
+| OWNER/REPO | 48 | 1 | 0 | 0 | 14 | 33 | 2026-12-22 00:08 UTC |
+| t-789/AI-watcher | 8 | 0 | 0 | 7 | 0 | 1 | 2026-12-21 04:45 UTC |
 | dev/null | 3 | 0 | 0 | 0 | 0 | 3 | 2026-12-20 19:50 UTC |
 | try-works/apachen | 3 | 0 | 0 | 0 | 0 | 3 | 2026-12-20 04:21 UTC |
+| yuntian_admin_pro/mianyu_wechat_login | 3 | 0 | 0 | 0 | 2 | 1 | 2026-12-21 13:15 UTC |
+| yuntian_admin_pro/xingweiyanzheng | 3 | 0 | 0 | 0 | 2 | 1 | 2026-12-21 13:15 UTC |
 | me/me | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-20 19:55 UTC |
 | owner/name | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-20 04:21 UTC |
+| yuntian_admin_pro/mianyu_shop_x | 2 | 0 | 0 | 0 | 1 | 1 | 2026-12-21 13:15 UTC |
+| yuntian_admin_pro/plugin-compatibility-layer | 2 | 0 | 0 | 0 | 2 | 0 | 2026-12-21 16:05 UTC |
 | aaa/aada | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 04:21 UTC |
 | etc/null | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 18:19 UTC |
+| hankcs/HanLP | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-21 07:47 UTC |
 | iQuarc/Geco | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 06:52 UTC |
 | walkingon/KyrieCloudHub | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 07:54 UTC |
 | walkingon/cocos-creator-ui-frame-simple | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 08:08 UTC |
+| yuntian_admin_pro/Phonology-Agent | 1 | 0 | 0 | 0 | 1 | 0 | 2026-12-21 11:10 UTC |
+| yuntian_admin_pro/idcsmart_migrate | 1 | 0 | 0 | 0 | 1 | 0 | 2026-12-21 11:10 UTC |
+| yuntianojo/zjmf-server | 1 | 0 | 0 | 0 | 1 | 0 | 2026-12-21 11:11 UTC |
+| yuntianojo/zjmf-v10-server | 1 | 0 | 0 | 0 | 1 | 0 | 2026-12-21 11:11 UTC |
 
 ## Daily breakdown
 
 | Repo | Date UTC | Total | Anthropic IP verified | Claude UA unverified | GitHub Camo | Other automated | Browser or other |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | try-works/apachenc | 2026-12-20 | 2608 | 12 | 7 | 2 | 524 | 2063 |
-| try-works/apachenc | 2026-12-21 | 53 | 0 | 0 | 0 | 15 | 38 |
+| try-works/apachenc | 2026-12-21 | 1255 | 3 | 1 | 0 | 177 | 1074 |
+| try-works/apachenc | 2026-12-22 | 38 | 0 | 0 | 0 | 2 | 36 |
 | OWNER/REPO | 2026-12-20 | 37 | 1 | 0 | 0 | 10 | 26 |
+| OWNER/REPO | 2026-12-21 | 9 | 0 | 0 | 0 | 3 | 6 |
+| OWNER/REPO | 2026-12-22 | 2 | 0 | 0 | 0 | 1 | 1 |
+| t-789/AI-watcher | 2026-12-21 | 8 | 0 | 0 | 7 | 0 | 1 |
 | dev/null | 2026-12-20 | 3 | 0 | 0 | 0 | 0 | 3 |
 | try-works/apachen | 2026-12-20 | 3 | 0 | 0 | 0 | 0 | 3 |
+| yuntian_admin_pro/mianyu_wechat_login | 2026-12-21 | 3 | 0 | 0 | 0 | 2 | 1 |
+| yuntian_admin_pro/xingweiyanzheng | 2026-12-21 | 3 | 0 | 0 | 0 | 2 | 1 |
 | me/me | 2026-12-20 | 2 | 0 | 0 | 0 | 0 | 2 |
 | owner/name | 2026-12-20 | 2 | 0 | 0 | 0 | 0 | 2 |
+| yuntian_admin_pro/mianyu_shop_x | 2026-12-21 | 2 | 0 | 0 | 0 | 1 | 1 |
+| yuntian_admin_pro/plugin-compatibility-layer | 2026-12-21 | 2 | 0 | 0 | 0 | 2 | 0 |
 | aaa/aada | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
 | etc/null | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
+| hankcs/HanLP | 2026-12-21 | 1 | 0 | 0 | 0 | 0 | 1 |
 | iQuarc/Geco | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
 | walkingon/KyrieCloudHub | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
 | walkingon/cocos-creator-ui-frame-simple | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
+| yuntian_admin_pro/Phonology-Agent | 2026-12-21 | 1 | 0 | 0 | 0 | 1 | 0 |
+| yuntian_admin_pro/idcsmart_migrate | 2026-12-21 | 1 | 0 | 0 | 0 | 1 | 0 |
+| yuntianojo/zjmf-server | 2026-12-21 | 1 | 0 | 0 | 0 | 1 | 0 |
+| yuntianojo/zjmf-v10-server | 2026-12-21 | 1 | 0 | 0 | 0 | 1 | 0 |
 
 ---
 
