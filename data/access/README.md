@@ -6,9 +6,9 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 
 ## Snapshot
 
-- **Snapshot timestamp (UTC):** 2026-12-24 00:35:20 UTC (`2026-12-24T00:35:20.425Z`)
-- **Snapshot date (UTC):** 2026-12-24
-- **Snapshot files:** [latest.json](latest.json) · [history/2026-12-24.json](history/2026-12-24.json)
+- **Snapshot timestamp (UTC):** 2026-12-25 00:35:56 UTC (`2026-12-25T00:35:56.822Z`)
+- **Snapshot date (UTC):** 2026-12-25
+- **Snapshot files:** [latest.json](latest.json) · [history/2026-12-25.json](history/2026-12-25.json)
 - **Public page:** [https://no-claude.com/access](https://no-claude.com/access)
 - **JSON API:** [https://no-claude.com/api/access/daily.json](https://no-claude.com/api/access/daily.json)
 
@@ -16,20 +16,21 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 
 | Repo | Total | Anthropic IP verified | Claude UA unverified | GitHub Camo | Other automated | Browser or other | Last seen UTC |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| try-works/apachenc | 5367 | 18 | 9 | 2 | 985 | 4353 | 2026-12-24 00:35 UTC |
-| OWNER/REPO | 59 | 1 | 0 | 3 | 15 | 40 | 2026-12-23 07:27 UTC |
-| t-789/AI-watcher | 9 | 0 | 0 | 8 | 0 | 1 | 2026-12-22 15:11 UTC |
-| ojoti/kvmcloud | 5 | 0 | 0 | 2 | 3 | 0 | 2026-12-23 15:42 UTC |
+| try-works/apachenc | 5669 | 18 | 9 | 2 | 1058 | 4582 | 2026-12-25 00:34 UTC |
+| OWNER/REPO | 62 | 1 | 0 | 6 | 15 | 40 | 2026-12-24 14:20 UTC |
+| t-789/AI-watcher | 22 | 0 | 0 | 20 | 0 | 2 | 2026-12-24 13:42 UTC |
+| ojoti/kvmcloud | 7 | 0 | 0 | 3 | 4 | 0 | 2026-12-24 16:04 UTC |
+| TuvokYang/dline | 4 | 0 | 0 | 0 | 0 | 4 | 2026-12-24 04:32 UTC |
 | yunizun/repo-anatomy | 4 | 0 | 0 | 0 | 1 | 3 | 2026-12-23 02:55 UTC |
+| yuntian_admin_pro/mianyu_wechat_login | 4 | 0 | 0 | 0 | 2 | 2 | 2026-12-24 19:30 UTC |
 | yuntian_admin_pro/plugin-compatibility-layer | 4 | 0 | 0 | 0 | 2 | 2 | 2026-12-23 01:19 UTC |
+| SphantosisDevTeam/Sphantosis | 3 | 0 | 0 | 1 | 1 | 1 | 2026-12-24 10:56 UTC |
 | dev/null | 3 | 0 | 0 | 0 | 0 | 3 | 2026-12-20 19:50 UTC |
 | try-works/apachen | 3 | 0 | 0 | 0 | 0 | 3 | 2026-12-20 04:21 UTC |
-| yuntian_admin_pro/mianyu_wechat_login | 3 | 0 | 0 | 0 | 2 | 1 | 2026-12-21 13:15 UTC |
 | yuntian_admin_pro/xingweiyanzheng | 3 | 0 | 0 | 0 | 2 | 1 | 2026-12-21 13:15 UTC |
 | yuntianojo/kvmcloud | 3 | 0 | 0 | 0 | 1 | 2 | 2026-12-23 19:53 UTC |
 | AnfieldCorsair/uAudio | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-23 15:07 UTC |
 | ChengzhuUwU/libAtsSim | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-23 00:06 UTC |
-| TuvokYang/dline | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-23 07:13 UTC |
 | me/me | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-20 19:55 UTC |
 | owner/name | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-20 04:21 UTC |
 | probe/probe | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-22 13:15 UTC |
@@ -43,6 +44,7 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | etc/null | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 18:19 UTC |
 | hankcs/HanLP | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-21 07:47 UTC |
 | iQuarc/Geco | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 06:52 UTC |
+| lokami/baota_deploy_plugin | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-24 13:57 UTC |
 | ojoti/idcsmart-app | 1 | 0 | 0 | 1 | 0 | 0 | 2026-12-22 01:34 UTC |
 | test/x | 1 | 0 | 0 | 0 | 1 | 0 | 2026-12-22 13:28 UTC |
 | walkingon/KyrieCloudHub | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 07:54 UTC |
@@ -59,30 +61,37 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | try-works/apachenc | 2026-12-21 | 1255 | 3 | 1 | 0 | 177 | 1074 |
 | try-works/apachenc | 2026-12-22 | 889 | 1 | 1 | 0 | 117 | 770 |
 | try-works/apachenc | 2026-12-23 | 605 | 2 | 0 | 0 | 166 | 437 |
-| try-works/apachenc | 2026-12-24 | 10 | 0 | 0 | 0 | 1 | 9 |
+| try-works/apachenc | 2026-12-24 | 304 | 0 | 0 | 0 | 70 | 234 |
+| try-works/apachenc | 2026-12-25 | 8 | 0 | 0 | 0 | 4 | 4 |
 | OWNER/REPO | 2026-12-20 | 37 | 1 | 0 | 0 | 10 | 26 |
 | OWNER/REPO | 2026-12-21 | 9 | 0 | 0 | 0 | 3 | 6 |
 | OWNER/REPO | 2026-12-22 | 10 | 0 | 0 | 2 | 2 | 6 |
 | OWNER/REPO | 2026-12-23 | 3 | 0 | 0 | 1 | 0 | 2 |
+| OWNER/REPO | 2026-12-24 | 3 | 0 | 0 | 3 | 0 | 0 |
 | t-789/AI-watcher | 2026-12-21 | 8 | 0 | 0 | 7 | 0 | 1 |
 | t-789/AI-watcher | 2026-12-22 | 1 | 0 | 0 | 1 | 0 | 0 |
+| t-789/AI-watcher | 2026-12-24 | 13 | 0 | 0 | 12 | 0 | 1 |
 | ojoti/kvmcloud | 2026-12-22 | 4 | 0 | 0 | 2 | 2 | 0 |
 | ojoti/kvmcloud | 2026-12-23 | 1 | 0 | 0 | 0 | 1 | 0 |
+| ojoti/kvmcloud | 2026-12-24 | 2 | 0 | 0 | 1 | 1 | 0 |
+| TuvokYang/dline | 2026-12-23 | 2 | 0 | 0 | 0 | 0 | 2 |
+| TuvokYang/dline | 2026-12-24 | 2 | 0 | 0 | 0 | 0 | 2 |
 | yunizun/repo-anatomy | 2026-12-22 | 3 | 0 | 0 | 0 | 0 | 3 |
 | yunizun/repo-anatomy | 2026-12-23 | 1 | 0 | 0 | 0 | 1 | 0 |
+| yuntian_admin_pro/mianyu_wechat_login | 2026-12-21 | 3 | 0 | 0 | 0 | 2 | 1 |
+| yuntian_admin_pro/mianyu_wechat_login | 2026-12-24 | 1 | 0 | 0 | 0 | 0 | 1 |
 | yuntian_admin_pro/plugin-compatibility-layer | 2026-12-21 | 2 | 0 | 0 | 0 | 2 | 0 |
 | yuntian_admin_pro/plugin-compatibility-layer | 2026-12-22 | 1 | 0 | 0 | 0 | 0 | 1 |
 | yuntian_admin_pro/plugin-compatibility-layer | 2026-12-23 | 1 | 0 | 0 | 0 | 0 | 1 |
+| SphantosisDevTeam/Sphantosis | 2026-12-24 | 3 | 0 | 0 | 1 | 1 | 1 |
 | dev/null | 2026-12-20 | 3 | 0 | 0 | 0 | 0 | 3 |
 | try-works/apachen | 2026-12-20 | 3 | 0 | 0 | 0 | 0 | 3 |
-| yuntian_admin_pro/mianyu_wechat_login | 2026-12-21 | 3 | 0 | 0 | 0 | 2 | 1 |
 | yuntian_admin_pro/xingweiyanzheng | 2026-12-21 | 3 | 0 | 0 | 0 | 2 | 1 |
 | yuntianojo/kvmcloud | 2026-12-22 | 1 | 0 | 0 | 0 | 1 | 0 |
 | yuntianojo/kvmcloud | 2026-12-23 | 2 | 0 | 0 | 0 | 0 | 2 |
 | AnfieldCorsair/uAudio | 2026-12-23 | 2 | 0 | 0 | 0 | 0 | 2 |
 | ChengzhuUwU/libAtsSim | 2026-12-22 | 1 | 0 | 0 | 0 | 0 | 1 |
 | ChengzhuUwU/libAtsSim | 2026-12-23 | 1 | 0 | 0 | 0 | 0 | 1 |
-| TuvokYang/dline | 2026-12-23 | 2 | 0 | 0 | 0 | 0 | 2 |
 | me/me | 2026-12-20 | 2 | 0 | 0 | 0 | 0 | 2 |
 | owner/name | 2026-12-20 | 2 | 0 | 0 | 0 | 0 | 2 |
 | probe/probe | 2026-12-22 | 2 | 0 | 0 | 0 | 0 | 2 |
@@ -97,6 +106,7 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | etc/null | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
 | hankcs/HanLP | 2026-12-21 | 1 | 0 | 0 | 0 | 0 | 1 |
 | iQuarc/Geco | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
+| lokami/baota_deploy_plugin | 2026-12-24 | 1 | 0 | 0 | 0 | 0 | 1 |
 | ojoti/idcsmart-app | 2026-12-22 | 1 | 0 | 0 | 1 | 0 | 0 |
 | test/x | 2026-12-22 | 1 | 0 | 0 | 0 | 1 | 0 |
 | walkingon/KyrieCloudHub | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |

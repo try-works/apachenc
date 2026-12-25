@@ -1,6 +1,6 @@
 {
   "schema": "apachenc-access-v1",
-  "generatedAt": "2026-12-24T00:35:20.425Z",
+  "generatedAt": "2026-12-25T00:35:56.822Z",
   "timezone": "UTC",
   "note": "Aggregated request telemetry only. No IP addresses or user agents are published. Claude user-agent matches are unverified unless the source IP is in Anthropic’s official crawler ranges. Not proof of training use.",
   "classifications": [
@@ -14,18 +14,18 @@
     {
       "repo": "try-works/apachenc",
       "firstSeen": "2026-12-20T03:06:20.202Z",
-      "lastSeen": "2026-12-24T00:35:18.124Z",
+      "lastSeen": "2026-12-25T00:34:48.511Z",
       "totals": {
-        "total": 5367,
+        "total": 5669,
         "anthropic-verified": 18,
         "claude-ua-unverified": 9,
         "github-camo": 2,
-        "other-automated": 985,
-        "browser-or-other": 4353,
+        "other-automated": 1058,
+        "browser-or-other": 4582,
         "endpoints": {
-          "page": 4322,
-          "verify": 157,
-          "pixel": 888
+          "page": 4593,
+          "verify": 170,
+          "pixel": 906
         }
       },
       "days": [
@@ -87,16 +87,30 @@
         },
         {
           "date": "2026-12-24",
-          "total": 10,
+          "total": 304,
           "anthropic-verified": 0,
           "claude-ua-unverified": 0,
           "github-camo": 0,
-          "other-automated": 1,
-          "browser-or-other": 9,
+          "other-automated": 70,
+          "browser-or-other": 234,
           "endpoints": {
-            "page": 9,
+            "page": 272,
+            "verify": 13,
+            "pixel": 19
+          }
+        },
+        {
+          "date": "2026-12-25",
+          "total": 8,
+          "anthropic-verified": 0,
+          "claude-ua-unverified": 0,
+          "github-camo": 0,
+          "other-automated": 4,
+          "browser-or-other": 4,
+          "endpoints": {
+            "page": 8,
             "verify": 0,
-            "pixel": 1
+            "pixel": 0
           }
         }
       ]
@@ -104,18 +118,18 @@
     {
       "repo": "OWNER/REPO",
       "firstSeen": "2026-12-20T04:21:15.283Z",
-      "lastSeen": "2026-12-23T07:27:16.977Z",
+      "lastSeen": "2026-12-24T14:20:45.385Z",
       "totals": {
-        "total": 59,
+        "total": 62,
         "anthropic-verified": 1,
         "claude-ua-unverified": 0,
-        "github-camo": 3,
+        "github-camo": 6,
         "other-automated": 15,
         "browser-or-other": 40,
         "endpoints": {
           "page": 0,
           "verify": 31,
-          "pixel": 28
+          "pixel": 31
         }
       },
       "days": [
@@ -174,24 +188,38 @@
             "verify": 2,
             "pixel": 1
           }
+        },
+        {
+          "date": "2026-12-24",
+          "total": 3,
+          "anthropic-verified": 0,
+          "claude-ua-unverified": 0,
+          "github-camo": 3,
+          "other-automated": 0,
+          "browser-or-other": 0,
+          "endpoints": {
+            "page": 0,
+            "verify": 0,
+            "pixel": 3
+          }
         }
       ]
     },
     {
       "repo": "t-789/AI-watcher",
       "firstSeen": "2026-12-21T01:46:18.029Z",
-      "lastSeen": "2026-12-22T15:11:27.106Z",
+      "lastSeen": "2026-12-24T13:42:54.845Z",
       "totals": {
-        "total": 9,
+        "total": 22,
         "anthropic-verified": 0,
         "claude-ua-unverified": 0,
-        "github-camo": 8,
+        "github-camo": 20,
         "other-automated": 0,
-        "browser-or-other": 1,
+        "browser-or-other": 2,
         "endpoints": {
           "page": 0,
-          "verify": 1,
-          "pixel": 8
+          "verify": 2,
+          "pixel": 20
         }
       },
       "days": [
@@ -222,24 +250,38 @@
             "verify": 0,
             "pixel": 1
           }
+        },
+        {
+          "date": "2026-12-24",
+          "total": 13,
+          "anthropic-verified": 0,
+          "claude-ua-unverified": 0,
+          "github-camo": 12,
+          "other-automated": 0,
+          "browser-or-other": 1,
+          "endpoints": {
+            "page": 0,
+            "verify": 1,
+            "pixel": 12
+          }
         }
       ]
     },
     {
       "repo": "ojoti/kvmcloud",
       "firstSeen": "2026-12-22T09:07:03.014Z",
-      "lastSeen": "2026-12-23T15:42:09.726Z",
+      "lastSeen": "2026-12-24T16:04:00.576Z",
       "totals": {
-        "total": 5,
+        "total": 7,
         "anthropic-verified": 0,
         "claude-ua-unverified": 0,
-        "github-camo": 2,
-        "other-automated": 3,
+        "github-camo": 3,
+        "other-automated": 4,
         "browser-or-other": 0,
         "endpoints": {
           "page": 0,
-          "verify": 2,
-          "pixel": 3
+          "verify": 3,
+          "pixel": 4
         }
       },
       "days": [
@@ -269,6 +311,68 @@
             "page": 0,
             "verify": 1,
             "pixel": 0
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "total": 2,
+          "anthropic-verified": 0,
+          "claude-ua-unverified": 0,
+          "github-camo": 1,
+          "other-automated": 1,
+          "browser-or-other": 0,
+          "endpoints": {
+            "page": 0,
+            "verify": 1,
+            "pixel": 1
+          }
+        }
+      ]
+    },
+    {
+      "repo": "TuvokYang/dline",
+      "firstSeen": "2026-12-23T07:13:58.218Z",
+      "lastSeen": "2026-12-24T04:32:47.614Z",
+      "totals": {
+        "total": 4,
+        "anthropic-verified": 0,
+        "claude-ua-unverified": 0,
+        "github-camo": 0,
+        "other-automated": 0,
+        "browser-or-other": 4,
+        "endpoints": {
+          "page": 2,
+          "verify": 0,
+          "pixel": 2
+        }
+      },
+      "days": [
+        {
+          "date": "2026-12-23",
+          "total": 2,
+          "anthropic-verified": 0,
+          "claude-ua-unverified": 0,
+          "github-camo": 0,
+          "other-automated": 0,
+          "browser-or-other": 2,
+          "endpoints": {
+            "page": 1,
+            "verify": 0,
+            "pixel": 1
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "total": 2,
+          "anthropic-verified": 0,
+          "claude-ua-unverified": 0,
+          "github-camo": 0,
+          "other-automated": 0,
+          "browser-or-other": 2,
+          "endpoints": {
+            "page": 1,
+            "verify": 0,
+            "pixel": 1
           }
         }
       ]
@@ -317,6 +421,54 @@
             "page": 0,
             "verify": 1,
             "pixel": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "yuntian_admin_pro/mianyu_wechat_login",
+      "firstSeen": "2026-12-21T11:10:27.777Z",
+      "lastSeen": "2026-12-24T19:30:05.759Z",
+      "totals": {
+        "total": 4,
+        "anthropic-verified": 0,
+        "claude-ua-unverified": 0,
+        "github-camo": 0,
+        "other-automated": 2,
+        "browser-or-other": 2,
+        "endpoints": {
+          "page": 0,
+          "verify": 0,
+          "pixel": 4
+        }
+      },
+      "days": [
+        {
+          "date": "2026-12-21",
+          "total": 3,
+          "anthropic-verified": 0,
+          "claude-ua-unverified": 0,
+          "github-camo": 0,
+          "other-automated": 2,
+          "browser-or-other": 1,
+          "endpoints": {
+            "page": 0,
+            "verify": 0,
+            "pixel": 3
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "total": 1,
+          "anthropic-verified": 0,
+          "claude-ua-unverified": 0,
+          "github-camo": 0,
+          "other-automated": 0,
+          "browser-or-other": 1,
+          "endpoints": {
+            "page": 0,
+            "verify": 0,
+            "pixel": 1
           }
         }
       ]
@@ -379,6 +531,40 @@
             "page": 0,
             "verify": 0,
             "pixel": 1
+          }
+        }
+      ]
+    },
+    {
+      "repo": "SphantosisDevTeam/Sphantosis",
+      "firstSeen": "2026-12-24T10:51:04.417Z",
+      "lastSeen": "2026-12-24T10:56:43.677Z",
+      "totals": {
+        "total": 3,
+        "anthropic-verified": 0,
+        "claude-ua-unverified": 0,
+        "github-camo": 1,
+        "other-automated": 1,
+        "browser-or-other": 1,
+        "endpoints": {
+          "page": 1,
+          "verify": 0,
+          "pixel": 2
+        }
+      },
+      "days": [
+        {
+          "date": "2026-12-24",
+          "total": 3,
+          "anthropic-verified": 0,
+          "claude-ua-unverified": 0,
+          "github-camo": 1,
+          "other-automated": 1,
+          "browser-or-other": 1,
+          "endpoints": {
+            "page": 1,
+            "verify": 0,
+            "pixel": 2
           }
         }
       ]
@@ -447,40 +633,6 @@
             "page": 0,
             "verify": 3,
             "pixel": 0
-          }
-        }
-      ]
-    },
-    {
-      "repo": "yuntian_admin_pro/mianyu_wechat_login",
-      "firstSeen": "2026-12-21T11:10:27.777Z",
-      "lastSeen": "2026-12-21T13:15:13.436Z",
-      "totals": {
-        "total": 3,
-        "anthropic-verified": 0,
-        "claude-ua-unverified": 0,
-        "github-camo": 0,
-        "other-automated": 2,
-        "browser-or-other": 1,
-        "endpoints": {
-          "page": 0,
-          "verify": 0,
-          "pixel": 3
-        }
-      },
-      "days": [
-        {
-          "date": "2026-12-21",
-          "total": 3,
-          "anthropic-verified": 0,
-          "claude-ua-unverified": 0,
-          "github-camo": 0,
-          "other-automated": 2,
-          "browser-or-other": 1,
-          "endpoints": {
-            "page": 0,
-            "verify": 0,
-            "pixel": 3
           }
         }
       ]
@@ -645,40 +797,6 @@
             "page": 0,
             "verify": 1,
             "pixel": 0
-          }
-        }
-      ]
-    },
-    {
-      "repo": "TuvokYang/dline",
-      "firstSeen": "2026-12-23T07:13:58.218Z",
-      "lastSeen": "2026-12-23T07:13:58.667Z",
-      "totals": {
-        "total": 2,
-        "anthropic-verified": 0,
-        "claude-ua-unverified": 0,
-        "github-camo": 0,
-        "other-automated": 0,
-        "browser-or-other": 2,
-        "endpoints": {
-          "page": 1,
-          "verify": 0,
-          "pixel": 1
-        }
-      },
-      "days": [
-        {
-          "date": "2026-12-23",
-          "total": 2,
-          "anthropic-verified": 0,
-          "claude-ua-unverified": 0,
-          "github-camo": 0,
-          "other-automated": 0,
-          "browser-or-other": 2,
-          "endpoints": {
-            "page": 1,
-            "verify": 0,
-            "pixel": 1
           }
         }
       ]
@@ -1125,6 +1243,40 @@
       "days": [
         {
           "date": "2026-12-20",
+          "total": 1,
+          "anthropic-verified": 0,
+          "claude-ua-unverified": 0,
+          "github-camo": 0,
+          "other-automated": 0,
+          "browser-or-other": 1,
+          "endpoints": {
+            "page": 0,
+            "verify": 1,
+            "pixel": 0
+          }
+        }
+      ]
+    },
+    {
+      "repo": "lokami/baota_deploy_plugin",
+      "firstSeen": "2026-12-24T13:57:34.770Z",
+      "lastSeen": "2026-12-24T13:57:34.770Z",
+      "totals": {
+        "total": 1,
+        "anthropic-verified": 0,
+        "claude-ua-unverified": 0,
+        "github-camo": 0,
+        "other-automated": 0,
+        "browser-or-other": 1,
+        "endpoints": {
+          "page": 0,
+          "verify": 1,
+          "pixel": 0
+        }
+      },
+      "days": [
+        {
+          "date": "2026-12-24",
           "total": 1,
           "anthropic-verified": 0,
           "claude-ua-unverified": 0,
