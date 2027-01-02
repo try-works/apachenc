@@ -6,9 +6,9 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 
 ## Snapshot
 
-- **Snapshot timestamp (UTC):** 2027-01-01 00:39:14 UTC (`2027-01-01T00:39:14.922Z`)
-- **Snapshot date (UTC):** 2027-01-01
-- **Snapshot files:** [latest.json](latest.json) · [history/2027-01-01.json](history/2027-01-01.json)
+- **Snapshot timestamp (UTC):** 2027-01-02 00:34:32 UTC (`2027-01-02T00:34:32.163Z`)
+- **Snapshot date (UTC):** 2027-01-02
+- **Snapshot files:** [latest.json](latest.json) · [history/2027-01-02.json](history/2027-01-02.json)
 - **Public page:** [https://no-claude.com/access](https://no-claude.com/access)
 - **JSON API:** [https://no-claude.com/api/access/daily.json](https://no-claude.com/api/access/daily.json)
 
@@ -16,31 +16,34 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 
 | Repo | Total | Anthropic IP verified | Claude UA unverified | GitHub Camo | Other automated | Browser or other | Last seen UTC |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| try-works/apachenc | 7443 | 18 | 11 | 2 | 1364 | 6048 | 2027-01-01 00:38 UTC |
-| OWNER/REPO | 97 | 1 | 0 | 26 | 16 | 54 | 2026-12-31 22:13 UTC |
+| try-works/apachenc | 7653 | 18 | 11 | 2 | 1432 | 6190 | 2027-01-02 00:34 UTC |
+| OWNER/REPO | 103 | 1 | 0 | 29 | 16 | 57 | 2027-01-01 15:04 UTC |
 | t-789/AI-watcher | 34 | 0 | 0 | 30 | 2 | 2 | 2026-12-31 00:21 UTC |
-| jiyounohanteisen/message-alphabets | 22 | 0 | 0 | 21 | 0 | 1 | 2026-12-31 04:47 UTC |
-| ojoti/kvmcloud | 16 | 0 | 0 | 12 | 4 | 0 | 2026-12-31 17:21 UTC |
-| ojoti/mianyu_pro | 16 | 0 | 0 | 14 | 0 | 2 | 2026-12-30 16:36 UTC |
+| ojoti/kvmcloud | 30 | 0 | 0 | 26 | 4 | 0 | 2027-01-01 15:19 UTC |
+| jiyounohanteisen/message-alphabets | 23 | 0 | 0 | 22 | 0 | 1 | 2027-01-01 08:45 UTC |
+| ojoti/mianyu_pro | 19 | 0 | 0 | 17 | 0 | 2 | 2027-01-01 14:18 UTC |
 | dannietjoh/stratosphere | 13 | 0 | 0 | 12 | 0 | 1 | 2026-12-30 14:45 UTC |
-| yuntian_admin_pro/plugin-compatibility-layer | 10 | 0 | 0 | 0 | 2 | 8 | 2026-12-30 20:41 UTC |
-| core-attention/benchmarks | 9 | 0 | 0 | 7 | 1 | 1 | 2026-12-30 02:36 UTC |
+| yuntian_admin_pro/plugin-compatibility-layer | 12 | 0 | 0 | 0 | 2 | 10 | 2027-01-01 13:54 UTC |
+| ojoti/mianyu-max | 11 | 0 | 0 | 11 | 0 | 0 | 2027-01-01 16:14 UTC |
+| core-attention/benchmarks | 10 | 0 | 0 | 8 | 1 | 1 | 2027-01-01 12:43 UTC |
+| ojoti/idcsmart-app | 10 | 0 | 0 | 10 | 0 | 0 | 2027-01-01 14:18 UTC |
+| yuntian_admin_pro/idcsmart_migrate | 10 | 0 | 0 | 0 | 4 | 6 | 2027-01-01 17:17 UTC |
+| yuntian_admin_pro/xingweiyanzheng | 9 | 0 | 0 | 0 | 4 | 5 | 2027-01-01 13:55 UTC |
 | TuvokYang/dline | 8 | 0 | 0 | 0 | 2 | 6 | 2026-12-30 14:17 UTC |
-| ojoti/idcsmart-app | 7 | 0 | 0 | 7 | 0 | 0 | 2026-12-31 12:46 UTC |
+| core-attention/core-attention | 8 | 2 | 0 | 3 | 2 | 1 | 2027-01-01 21:58 UTC |
+| justbecauseph/lampas-pipeline | 7 | 0 | 0 | 6 | 0 | 1 | 2027-01-01 12:15 UTC |
 | yuntianojo/kvmcloud | 7 | 0 | 0 | 0 | 1 | 6 | 2026-12-29 08:57 UTC |
-| justbecauseph/lampas-pipeline | 6 | 0 | 0 | 5 | 0 | 1 | 2026-12-31 18:14 UTC |
+| yuntian_admin_pro/mianyu_shop_x | 6 | 0 | 0 | 0 | 1 | 5 | 2027-01-01 13:55 UTC |
 | yuntian_admin_pro/mianyu_wechat_login | 6 | 0 | 0 | 0 | 2 | 4 | 2026-12-29 15:47 UTC |
-| yuntian_admin_pro/xingweiyanzheng | 6 | 0 | 0 | 0 | 3 | 3 | 2026-12-28 13:01 UTC |
-| core-attention/core-attention | 5 | 0 | 0 | 2 | 2 | 1 | 2026-12-31 02:47 UTC |
 | yunizun/repo-anatomy | 5 | 0 | 0 | 0 | 2 | 3 | 2026-12-29 15:24 UTC |
 | AnfieldCorsair/uAudio | 4 | 0 | 0 | 0 | 0 | 4 | 2026-12-30 10:59 UTC |
 | dannietjoh/opencode-dual-model-example | 4 | 0 | 0 | 3 | 1 | 0 | 2026-12-31 09:58 UTC |
-| ojoti/mianyu-max | 4 | 0 | 0 | 4 | 0 | 0 | 2026-12-31 13:00 UTC |
 | try-works/apachen | 4 | 0 | 0 | 0 | 1 | 3 | 2026-12-31 03:25 UTC |
-| yuntian_admin_pro/idcsmart_migrate | 4 | 0 | 0 | 0 | 3 | 1 | 2026-12-30 22:30 UTC |
-| yuntian_admin_pro/mianyu_shop_x | 4 | 0 | 0 | 0 | 1 | 3 | 2026-12-27 06:28 UTC |
 | SphantosisDevTeam/Sphantosis | 3 | 0 | 0 | 1 | 1 | 1 | 2026-12-24 10:56 UTC |
+| danilamalafeev/dexter-metal | 3 | 0 | 0 | 0 | 0 | 3 | 2027-01-01 15:32 UTC |
 | dev/null | 3 | 0 | 0 | 0 | 0 | 3 | 2026-12-20 19:50 UTC |
+| justbecauseph/alina | 3 | 0 | 0 | 1 | 2 | 0 | 2027-01-02 00:18 UTC |
+| ojoti/mianyu_buy_gift | 3 | 0 | 0 | 3 | 0 | 0 | 2027-01-01 14:18 UTC |
 | xssprobe/test | 3 | 0 | 0 | 0 | 0 | 3 | 2026-12-27 13:51 UTC |
 | CRThu/mihomo-sub | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-29 02:56 UTC |
 | ChengzhuUwU/libAtsSim | 2 | 0 | 0 | 0 | 0 | 2 | 2026-12-23 00:06 UTC |
@@ -55,20 +58,18 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | A-B_c.d/e.f-g_h | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-27 13:57 UTC |
 | ChengzhuUwU/LuisaComputeSimulator | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-22 14:18 UTC |
 | ChengzhuUwU/Untangling26 | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-22 14:17 UTC |
+| Mitroshenkov87/shorashim | 1 | 0 | 0 | 0 | 1 | 0 | 2027-01-01 22:18 UTC |
 | TiJ-code/Registermaschine | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-23 13:26 UTC |
 | WeZZard/auto-refine | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-22 02:09 UTC |
 | WheretoSleepinNJU/NJU-Class-Shedule-Flutter | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-29 03:54 UTC |
 | WittyRyuji/WittyWorkGo | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-30 14:06 UTC |
 | aaa/aada | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 04:21 UTC |
-| danilamalafeev/dexter-metal | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-29 20:46 UTC |
 | etc/null | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 18:19 UTC |
 | flowcopilot/aether | 1 | 0 | 0 | 0 | 1 | 0 | 2026-12-26 17:03 UTC |
 | hankcs/HanLP | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-21 07:47 UTC |
 | iQuarc/Geco | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 06:52 UTC |
-| justbecauseph/alina | 1 | 0 | 0 | 1 | 0 | 0 | 2026-12-29 07:36 UTC |
 | justbecauseph/haruhi | 1 | 0 | 0 | 1 | 0 | 0 | 2026-12-29 07:36 UTC |
 | lokami/baota_deploy_plugin | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-24 13:57 UTC |
-| ojoti/mianyu_buy_gift | 1 | 0 | 0 | 1 | 0 | 0 | 2026-12-31 02:08 UTC |
 | test/x | 1 | 0 | 0 | 0 | 1 | 0 | 2026-12-22 13:28 UTC |
 | w-959ce79096eb.xn-ai.xyz/x | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-27 13:54 UTC |
 | walkingon/KyrieCloudHub | 1 | 0 | 0 | 0 | 0 | 1 | 2026-12-20 07:54 UTC |
@@ -91,7 +92,8 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | try-works/apachenc | 2026-12-29 | 301 | 0 | 0 | 0 | 46 | 255 |
 | try-works/apachenc | 2026-12-30 | 200 | 0 | 1 | 0 | 27 | 172 |
 | try-works/apachenc | 2026-12-31 | 164 | 0 | 0 | 0 | 25 | 139 |
-| try-works/apachenc | 2027-01-01 | 8 | 0 | 0 | 0 | 0 | 8 |
+| try-works/apachenc | 2027-01-01 | 209 | 0 | 0 | 0 | 65 | 144 |
+| try-works/apachenc | 2027-01-02 | 9 | 0 | 0 | 0 | 3 | 6 |
 | OWNER/REPO | 2026-12-20 | 37 | 1 | 0 | 0 | 10 | 26 |
 | OWNER/REPO | 2026-12-21 | 9 | 0 | 0 | 0 | 3 | 6 |
 | OWNER/REPO | 2026-12-22 | 10 | 0 | 0 | 2 | 2 | 6 |
@@ -104,6 +106,7 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | OWNER/REPO | 2026-12-29 | 3 | 0 | 0 | 1 | 0 | 2 |
 | OWNER/REPO | 2026-12-30 | 19 | 0 | 0 | 16 | 0 | 3 |
 | OWNER/REPO | 2026-12-31 | 4 | 0 | 0 | 3 | 0 | 1 |
+| OWNER/REPO | 2027-01-01 | 6 | 0 | 0 | 3 | 0 | 3 |
 | t-789/AI-watcher | 2026-12-21 | 8 | 0 | 0 | 7 | 0 | 1 |
 | t-789/AI-watcher | 2026-12-22 | 1 | 0 | 0 | 1 | 0 | 0 |
 | t-789/AI-watcher | 2026-12-24 | 13 | 0 | 0 | 12 | 0 | 1 |
@@ -112,9 +115,6 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | t-789/AI-watcher | 2026-12-29 | 4 | 0 | 0 | 3 | 1 | 0 |
 | t-789/AI-watcher | 2026-12-30 | 1 | 0 | 0 | 0 | 1 | 0 |
 | t-789/AI-watcher | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
-| jiyounohanteisen/message-alphabets | 2026-12-28 | 11 | 0 | 0 | 10 | 0 | 1 |
-| jiyounohanteisen/message-alphabets | 2026-12-29 | 10 | 0 | 0 | 10 | 0 | 0 |
-| jiyounohanteisen/message-alphabets | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
 | ojoti/kvmcloud | 2026-12-22 | 4 | 0 | 0 | 2 | 2 | 0 |
 | ojoti/kvmcloud | 2026-12-23 | 1 | 0 | 0 | 0 | 1 | 0 |
 | ojoti/kvmcloud | 2026-12-24 | 2 | 0 | 0 | 1 | 1 | 0 |
@@ -122,8 +122,14 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | ojoti/kvmcloud | 2026-12-27 | 1 | 0 | 0 | 1 | 0 | 0 |
 | ojoti/kvmcloud | 2026-12-30 | 2 | 0 | 0 | 2 | 0 | 0 |
 | ojoti/kvmcloud | 2026-12-31 | 3 | 0 | 0 | 3 | 0 | 0 |
+| ojoti/kvmcloud | 2027-01-01 | 14 | 0 | 0 | 14 | 0 | 0 |
+| jiyounohanteisen/message-alphabets | 2026-12-28 | 11 | 0 | 0 | 10 | 0 | 1 |
+| jiyounohanteisen/message-alphabets | 2026-12-29 | 10 | 0 | 0 | 10 | 0 | 0 |
+| jiyounohanteisen/message-alphabets | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
+| jiyounohanteisen/message-alphabets | 2027-01-01 | 1 | 0 | 0 | 1 | 0 | 0 |
 | ojoti/mianyu_pro | 2026-12-28 | 14 | 0 | 0 | 12 | 0 | 2 |
 | ojoti/mianyu_pro | 2026-12-30 | 2 | 0 | 0 | 2 | 0 | 0 |
+| ojoti/mianyu_pro | 2027-01-01 | 3 | 0 | 0 | 3 | 0 | 0 |
 | dannietjoh/stratosphere | 2026-12-27 | 4 | 0 | 0 | 3 | 0 | 1 |
 | dannietjoh/stratosphere | 2026-12-28 | 2 | 0 | 0 | 2 | 0 | 0 |
 | dannietjoh/stratosphere | 2026-12-29 | 1 | 0 | 0 | 1 | 0 | 0 |
@@ -134,39 +140,57 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | yuntian_admin_pro/plugin-compatibility-layer | 2026-12-27 | 1 | 0 | 0 | 0 | 0 | 1 |
 | yuntian_admin_pro/plugin-compatibility-layer | 2026-12-28 | 4 | 0 | 0 | 0 | 0 | 4 |
 | yuntian_admin_pro/plugin-compatibility-layer | 2026-12-30 | 1 | 0 | 0 | 0 | 0 | 1 |
+| yuntian_admin_pro/plugin-compatibility-layer | 2027-01-01 | 2 | 0 | 0 | 0 | 0 | 2 |
+| ojoti/mianyu-max | 2026-12-28 | 2 | 0 | 0 | 2 | 0 | 0 |
+| ojoti/mianyu-max | 2026-12-31 | 2 | 0 | 0 | 2 | 0 | 0 |
+| ojoti/mianyu-max | 2027-01-01 | 7 | 0 | 0 | 7 | 0 | 0 |
 | core-attention/benchmarks | 2026-12-29 | 7 | 0 | 0 | 5 | 1 | 1 |
 | core-attention/benchmarks | 2026-12-30 | 2 | 0 | 0 | 2 | 0 | 0 |
-| TuvokYang/dline | 2026-12-23 | 2 | 0 | 0 | 0 | 0 | 2 |
-| TuvokYang/dline | 2026-12-24 | 2 | 0 | 0 | 0 | 0 | 2 |
-| TuvokYang/dline | 2026-12-25 | 1 | 0 | 0 | 0 | 1 | 0 |
-| TuvokYang/dline | 2026-12-26 | 1 | 0 | 0 | 0 | 1 | 0 |
-| TuvokYang/dline | 2026-12-30 | 2 | 0 | 0 | 0 | 0 | 2 |
+| core-attention/benchmarks | 2027-01-01 | 1 | 0 | 0 | 1 | 0 | 0 |
 | ojoti/idcsmart-app | 2026-12-22 | 1 | 0 | 0 | 1 | 0 | 0 |
 | ojoti/idcsmart-app | 2026-12-25 | 2 | 0 | 0 | 2 | 0 | 0 |
 | ojoti/idcsmart-app | 2026-12-26 | 1 | 0 | 0 | 1 | 0 | 0 |
 | ojoti/idcsmart-app | 2026-12-27 | 1 | 0 | 0 | 1 | 0 | 0 |
 | ojoti/idcsmart-app | 2026-12-30 | 1 | 0 | 0 | 1 | 0 | 0 |
 | ojoti/idcsmart-app | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
+| ojoti/idcsmart-app | 2027-01-01 | 3 | 0 | 0 | 3 | 0 | 0 |
+| yuntian_admin_pro/idcsmart_migrate | 2026-12-21 | 1 | 0 | 0 | 0 | 1 | 0 |
+| yuntian_admin_pro/idcsmart_migrate | 2026-12-22 | 1 | 0 | 0 | 0 | 1 | 0 |
+| yuntian_admin_pro/idcsmart_migrate | 2026-12-26 | 1 | 0 | 0 | 0 | 1 | 0 |
+| yuntian_admin_pro/idcsmart_migrate | 2026-12-30 | 1 | 0 | 0 | 0 | 0 | 1 |
+| yuntian_admin_pro/idcsmart_migrate | 2027-01-01 | 6 | 0 | 0 | 0 | 1 | 5 |
+| yuntian_admin_pro/xingweiyanzheng | 2026-12-21 | 3 | 0 | 0 | 0 | 2 | 1 |
+| yuntian_admin_pro/xingweiyanzheng | 2026-12-25 | 1 | 0 | 0 | 0 | 0 | 1 |
+| yuntian_admin_pro/xingweiyanzheng | 2026-12-26 | 1 | 0 | 0 | 0 | 1 | 0 |
+| yuntian_admin_pro/xingweiyanzheng | 2026-12-28 | 1 | 0 | 0 | 0 | 0 | 1 |
+| yuntian_admin_pro/xingweiyanzheng | 2027-01-01 | 3 | 0 | 0 | 0 | 1 | 2 |
+| TuvokYang/dline | 2026-12-23 | 2 | 0 | 0 | 0 | 0 | 2 |
+| TuvokYang/dline | 2026-12-24 | 2 | 0 | 0 | 0 | 0 | 2 |
+| TuvokYang/dline | 2026-12-25 | 1 | 0 | 0 | 0 | 1 | 0 |
+| TuvokYang/dline | 2026-12-26 | 1 | 0 | 0 | 0 | 1 | 0 |
+| TuvokYang/dline | 2026-12-30 | 2 | 0 | 0 | 0 | 0 | 2 |
+| core-attention/core-attention | 2026-12-29 | 3 | 0 | 0 | 0 | 2 | 1 |
+| core-attention/core-attention | 2026-12-30 | 1 | 0 | 0 | 1 | 0 | 0 |
+| core-attention/core-attention | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
+| core-attention/core-attention | 2027-01-01 | 3 | 2 | 0 | 1 | 0 | 0 |
+| justbecauseph/lampas-pipeline | 2026-12-28 | 2 | 0 | 0 | 1 | 0 | 1 |
+| justbecauseph/lampas-pipeline | 2026-12-29 | 1 | 0 | 0 | 1 | 0 | 0 |
+| justbecauseph/lampas-pipeline | 2026-12-30 | 2 | 0 | 0 | 2 | 0 | 0 |
+| justbecauseph/lampas-pipeline | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
+| justbecauseph/lampas-pipeline | 2027-01-01 | 1 | 0 | 0 | 1 | 0 | 0 |
 | yuntianojo/kvmcloud | 2026-12-22 | 1 | 0 | 0 | 0 | 1 | 0 |
 | yuntianojo/kvmcloud | 2026-12-23 | 2 | 0 | 0 | 0 | 0 | 2 |
 | yuntianojo/kvmcloud | 2026-12-25 | 1 | 0 | 0 | 0 | 0 | 1 |
 | yuntianojo/kvmcloud | 2026-12-26 | 2 | 0 | 0 | 0 | 0 | 2 |
 | yuntianojo/kvmcloud | 2026-12-29 | 1 | 0 | 0 | 0 | 0 | 1 |
-| justbecauseph/lampas-pipeline | 2026-12-28 | 2 | 0 | 0 | 1 | 0 | 1 |
-| justbecauseph/lampas-pipeline | 2026-12-29 | 1 | 0 | 0 | 1 | 0 | 0 |
-| justbecauseph/lampas-pipeline | 2026-12-30 | 2 | 0 | 0 | 2 | 0 | 0 |
-| justbecauseph/lampas-pipeline | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
+| yuntian_admin_pro/mianyu_shop_x | 2026-12-21 | 2 | 0 | 0 | 0 | 1 | 1 |
+| yuntian_admin_pro/mianyu_shop_x | 2026-12-26 | 1 | 0 | 0 | 0 | 0 | 1 |
+| yuntian_admin_pro/mianyu_shop_x | 2026-12-27 | 1 | 0 | 0 | 0 | 0 | 1 |
+| yuntian_admin_pro/mianyu_shop_x | 2027-01-01 | 2 | 0 | 0 | 0 | 0 | 2 |
 | yuntian_admin_pro/mianyu_wechat_login | 2026-12-21 | 3 | 0 | 0 | 0 | 2 | 1 |
 | yuntian_admin_pro/mianyu_wechat_login | 2026-12-24 | 1 | 0 | 0 | 0 | 0 | 1 |
 | yuntian_admin_pro/mianyu_wechat_login | 2026-12-28 | 1 | 0 | 0 | 0 | 0 | 1 |
 | yuntian_admin_pro/mianyu_wechat_login | 2026-12-29 | 1 | 0 | 0 | 0 | 0 | 1 |
-| yuntian_admin_pro/xingweiyanzheng | 2026-12-21 | 3 | 0 | 0 | 0 | 2 | 1 |
-| yuntian_admin_pro/xingweiyanzheng | 2026-12-25 | 1 | 0 | 0 | 0 | 0 | 1 |
-| yuntian_admin_pro/xingweiyanzheng | 2026-12-26 | 1 | 0 | 0 | 0 | 1 | 0 |
-| yuntian_admin_pro/xingweiyanzheng | 2026-12-28 | 1 | 0 | 0 | 0 | 0 | 1 |
-| core-attention/core-attention | 2026-12-29 | 3 | 0 | 0 | 0 | 2 | 1 |
-| core-attention/core-attention | 2026-12-30 | 1 | 0 | 0 | 1 | 0 | 0 |
-| core-attention/core-attention | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
 | yunizun/repo-anatomy | 2026-12-22 | 3 | 0 | 0 | 0 | 0 | 3 |
 | yunizun/repo-anatomy | 2026-12-23 | 1 | 0 | 0 | 0 | 1 | 0 |
 | yunizun/repo-anatomy | 2026-12-29 | 1 | 0 | 0 | 0 | 1 | 0 |
@@ -176,19 +200,16 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | dannietjoh/opencode-dual-model-example | 2026-12-29 | 2 | 0 | 0 | 1 | 1 | 0 |
 | dannietjoh/opencode-dual-model-example | 2026-12-30 | 1 | 0 | 0 | 1 | 0 | 0 |
 | dannietjoh/opencode-dual-model-example | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
-| ojoti/mianyu-max | 2026-12-28 | 2 | 0 | 0 | 2 | 0 | 0 |
-| ojoti/mianyu-max | 2026-12-31 | 2 | 0 | 0 | 2 | 0 | 0 |
 | try-works/apachen | 2026-12-20 | 3 | 0 | 0 | 0 | 0 | 3 |
 | try-works/apachen | 2026-12-31 | 1 | 0 | 0 | 0 | 1 | 0 |
-| yuntian_admin_pro/idcsmart_migrate | 2026-12-21 | 1 | 0 | 0 | 0 | 1 | 0 |
-| yuntian_admin_pro/idcsmart_migrate | 2026-12-22 | 1 | 0 | 0 | 0 | 1 | 0 |
-| yuntian_admin_pro/idcsmart_migrate | 2026-12-26 | 1 | 0 | 0 | 0 | 1 | 0 |
-| yuntian_admin_pro/idcsmart_migrate | 2026-12-30 | 1 | 0 | 0 | 0 | 0 | 1 |
-| yuntian_admin_pro/mianyu_shop_x | 2026-12-21 | 2 | 0 | 0 | 0 | 1 | 1 |
-| yuntian_admin_pro/mianyu_shop_x | 2026-12-26 | 1 | 0 | 0 | 0 | 0 | 1 |
-| yuntian_admin_pro/mianyu_shop_x | 2026-12-27 | 1 | 0 | 0 | 0 | 0 | 1 |
 | SphantosisDevTeam/Sphantosis | 2026-12-24 | 3 | 0 | 0 | 1 | 1 | 1 |
+| danilamalafeev/dexter-metal | 2026-12-29 | 1 | 0 | 0 | 0 | 0 | 1 |
+| danilamalafeev/dexter-metal | 2027-01-01 | 2 | 0 | 0 | 0 | 0 | 2 |
 | dev/null | 2026-12-20 | 3 | 0 | 0 | 0 | 0 | 3 |
+| justbecauseph/alina | 2026-12-29 | 1 | 0 | 0 | 1 | 0 | 0 |
+| justbecauseph/alina | 2027-01-02 | 2 | 0 | 0 | 0 | 2 | 0 |
+| ojoti/mianyu_buy_gift | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
+| ojoti/mianyu_buy_gift | 2027-01-01 | 2 | 0 | 0 | 2 | 0 | 0 |
 | xssprobe/test | 2026-12-27 | 3 | 0 | 0 | 0 | 0 | 3 |
 | CRThu/mihomo-sub | 2026-12-29 | 2 | 0 | 0 | 0 | 0 | 2 |
 | ChengzhuUwU/libAtsSim | 2026-12-22 | 1 | 0 | 0 | 0 | 0 | 1 |
@@ -208,20 +229,18 @@ No IP addresses or user agents are published in this snapshot. Verified Anthropi
 | A-B_c.d/e.f-g_h | 2026-12-27 | 1 | 0 | 0 | 0 | 0 | 1 |
 | ChengzhuUwU/LuisaComputeSimulator | 2026-12-22 | 1 | 0 | 0 | 0 | 0 | 1 |
 | ChengzhuUwU/Untangling26 | 2026-12-22 | 1 | 0 | 0 | 0 | 0 | 1 |
+| Mitroshenkov87/shorashim | 2027-01-01 | 1 | 0 | 0 | 0 | 1 | 0 |
 | TiJ-code/Registermaschine | 2026-12-23 | 1 | 0 | 0 | 0 | 0 | 1 |
 | WeZZard/auto-refine | 2026-12-22 | 1 | 0 | 0 | 0 | 0 | 1 |
 | WheretoSleepinNJU/NJU-Class-Shedule-Flutter | 2026-12-29 | 1 | 0 | 0 | 0 | 0 | 1 |
 | WittyRyuji/WittyWorkGo | 2026-12-30 | 1 | 0 | 0 | 0 | 0 | 1 |
 | aaa/aada | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
-| danilamalafeev/dexter-metal | 2026-12-29 | 1 | 0 | 0 | 0 | 0 | 1 |
 | etc/null | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
 | flowcopilot/aether | 2026-12-26 | 1 | 0 | 0 | 0 | 1 | 0 |
 | hankcs/HanLP | 2026-12-21 | 1 | 0 | 0 | 0 | 0 | 1 |
 | iQuarc/Geco | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
-| justbecauseph/alina | 2026-12-29 | 1 | 0 | 0 | 1 | 0 | 0 |
 | justbecauseph/haruhi | 2026-12-29 | 1 | 0 | 0 | 1 | 0 | 0 |
 | lokami/baota_deploy_plugin | 2026-12-24 | 1 | 0 | 0 | 0 | 0 | 1 |
-| ojoti/mianyu_buy_gift | 2026-12-31 | 1 | 0 | 0 | 1 | 0 | 0 |
 | test/x | 2026-12-22 | 1 | 0 | 0 | 0 | 1 | 0 |
 | w-959ce79096eb.xn-ai.xyz/x | 2026-12-27 | 1 | 0 | 0 | 0 | 0 | 1 |
 | walkingon/KyrieCloudHub | 2026-12-20 | 1 | 0 | 0 | 0 | 0 | 1 |
